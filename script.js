@@ -3,6 +3,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const gallery = document.getElementById("photoGallery");
   const images = [
     // Add your image URLs here,
+    "images/sunset_pic_1.jpg",
+    "images/sunset_pic_2.jpg",
+    "images/sunset_pic_3.jpg",
   ];
 
   images.forEach((src) => {
